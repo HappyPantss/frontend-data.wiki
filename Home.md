@@ -1,4 +1,4 @@
-Welcome to the frontend-data wiki!
+Welcome to the functional-programming wiki!
 
 In this repository you will find things from the assignments from this course!
 
