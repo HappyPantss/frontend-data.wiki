@@ -1,6 +1,6 @@
-# Process
-See the [Survey data](https://github.com/HappyPantss/frontend-data/wiki/Transforming#first)<br>
-See the [RDW data](https://github.com/HappyPantss/frontend-data/wiki/Transforming#rdw-data)
+**Go to:**<br>
+* [Survey data](https://github.com/HappyPantss/frontend-data/wiki/Transforming#first)<br>
+* [RDW data](https://github.com/HappyPantss/frontend-data/wiki/Transforming#rdw-data)
 
 ## Survey data
 The first tries were difficult for me. I had to load the JSON file in my JS/HTML.
