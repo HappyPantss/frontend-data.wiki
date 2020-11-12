@@ -1,5 +1,5 @@
 # Process
-See the [Survey data](https://github.com/HappyPantss/frontend-data/wiki/Fetching#first)<br>
+See the [Survey data](https://github.com/HappyPantss/frontend-data/wiki/Transforming#first)<br>
 See the [RDW data](https://github.com/HappyPantss/frontend-data/wiki/Transforming#rdw-data)
 
 ## Survey data
