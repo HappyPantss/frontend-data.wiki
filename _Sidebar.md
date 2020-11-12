@@ -8,7 +8,7 @@
 ## Functional patterns
 ### :books: &nbsp; [Fetching data](https://github.com/HappyPantss/frontend-data/wiki/Fetching)<br>
 ### :broom: &nbsp; [Transforming data](https://github.com/HappyPantss/frontend-data/wiki/Transforming)<br>
-### :bar_chart: &nbsp; [Visualizing data](https://github.com/HappyPantss/frontend-data/Visualizing)<br>
+### :bar_chart: &nbsp; [Visualizing data](https://github.com/HappyPantss/frontend-data/wiki/Visualizing)<br>
 
 ## Process
 ### :open_book: &nbsp; [Dailylog](https://github.com/HappyPantss/frontend-data/wiki/Dailylog)<br>
