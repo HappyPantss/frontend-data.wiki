@@ -77,6 +77,7 @@ let filterData = (dataArray, key) => {
 This code gets the filtered data, so all the years, and slices everything but the first 4 letters/ numbers.
 **Outcome:**
 ![Sliced data](https://i.imgur.com/ABsCrnp.png)
+Here you can also see the unique years. That's nice to know, because that are the years that will show in my pie chart!
 
 ### Making a new array
 As shown in [Fetching](https://github.com/HappyPantss/frontend-data/wiki/Fetching) I used a function to loop through the array of years. If there is a object with an empty value, we change it to 0. If there is a value, we push it into a new array, and add them together to see how many there are.
@@ -102,3 +103,5 @@ getData(dataSource2).then((RDWData) => {
 	makePieChart(aantalPerJaarArray);
 });
 ```
+**Outcome:**
+![Year values](https://i.imgur.com/VwttQ5i.png)
