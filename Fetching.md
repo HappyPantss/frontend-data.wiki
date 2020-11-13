@@ -37,7 +37,7 @@ async function getData(url) {
 
 After fetching, I can get the data from de dataset (dataSource2 / GEO PenR). In the same code, I am counting all years that are in the dataset, and add them together to see how many the year counts.
 
-```Javavscript
+```Javascript
 // Get data from dataSource 2 (GEO PenR) and count all the years in the array
 getData(dataSource2).then((RDWData) => {
   // console.log("all data: ", RDWData)
