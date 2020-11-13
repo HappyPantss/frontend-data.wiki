@@ -73,7 +73,7 @@ As you can see, the values give you the year, month and day. But if I want to co
 let filterData = (dataArray, key) => {
   return dataArray.map((item) => item[key].slice(0, 4));
 };
-```<br>
+```
 This code gets the filtered data, so all the years, and slices everything but the first 4 letters/ numbers.<br>
 **Outcome:**<br>
 ![Sliced data](https://i.imgur.com/ABsCrnp.png)<br>
@@ -102,6 +102,6 @@ getData(dataSource2).then((RDWData) => {
   
 	makePieChart(aantalPerJaarArray);
 });
-```<br>
+```
 **Outcome:**<br>
 ![Year values](https://i.imgur.com/VwttQ5i.png)
