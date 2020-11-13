@@ -1,7 +1,3 @@
-**Go to:**<br>
-* [Survey data](https://github.com/HappyPantss/frontend-data/wiki/Fetching#survey-data)
-* [RDW data](https://github.com/HappyPantss/frontend-data/wiki/Fetching#rdw-data)
-
 ## RDW data
 With help from modules, I'm loading the links to the datasets into my project. The code in `config.js` looks like:
 ```Javascript
