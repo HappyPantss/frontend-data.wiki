@@ -28,4 +28,6 @@ The topic is 'The Car In The City'. I want to know why and how Park and Ride par
 I think there will be a fair amount of Park and Ride places in North-Holland. There will be one year where there are a lot of Park and Ride areas have been added. The question about what is the capacity of each P+R in North-Holland, will get smaller. 
 
 ## Sketches<br>
-![Pie Chart sketch](https://i.imgur.com/CNcjAMf.jpg)
+![Pie Chart sketch 1](https://i.imgur.com/CNcjAMf.jpg)
+![Pie Chart sketch 2](https://i.imgur.com/aLwzPR8.jpg)
+![Pie Chart sketch 3](https://i.imgur.com/wA99Rt9.jpg)
