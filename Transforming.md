@@ -99,8 +99,6 @@ getData(dataSource2).then((RDWData) => {
     // Count for every found item 1 to the value
     aantalPerJaarArray.find((item) => item.year == jaar).value += 1;
   });
-  
-	makePieChart(aantalPerJaarArray);
 });
 ```
 **Outcome:**<br>
