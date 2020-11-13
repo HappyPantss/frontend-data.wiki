@@ -60,6 +60,25 @@ let showBlue = replaceAll.filter(answer => answer === "#" + hexBlue);
 ```
 
 ## RDW data
+### Changing the data
+To make perfectly use of the data, I have to change it. If I console.log the whole dataset it looks like this:
+![Old array](https://i.imgur.com/mOBCBPi.png)
+
+After filtering them to only see the startdataarea data:
+![Filtered array](https://i.imgur.com/vWWW1LW.png)
+
+As you can see, the values give you the year, month and day. But if I want to convert that into my chart, it won't work. Because I only want the years. So I used the following code, to clean the data to something usefull.
+```Javascript
+// Returns all values for a certain key in an array of data
+let filterData = (dataArray, key) => {
+  return dataArray.map((item) => item[key].slice(0, 4));
+};
+```
+This code gets the filtered data, so all the years, and slices everything but the first 4 letters/ numbers.
+**Outcome:**
+![Sliced data](https://i.imgur.com/ABsCrnp.png)
+
+### Making a new array
 As shown in [Fetching](https://github.com/HappyPantss/frontend-data/wiki/Fetching) I used a function to loop through the array of years. If there is a object with an empty value, we change it to 0. If there is a value, we push it into a new array, and add them together to see how many there are.
 ```Javascript
 // Get data from dataSource 2 (GEO PenR) and count all the years in the array
